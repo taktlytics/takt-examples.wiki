@@ -1,6 +1,6 @@
 # Takt Examples
 
-Minimal, self-contained example apps for [Takt](https://github.com/vskstudio/takt-core) — a privacy-friendly, self-hosted analytics SDK — one per framework, for both JavaScript and PHP. Each app consumes the real published package and builds in CI.
+Minimal, self-contained example apps for [Takt](https://github.com/taktlytics/takt-core) — a privacy-friendly, self-hosted analytics SDK — one per framework, for both JavaScript and PHP. Each app consumes the real published package and builds in CI.
 
 Copy any folder, run it, and adapt.
 
